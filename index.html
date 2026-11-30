@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f2f0eb">
+  <meta name="description" content="프로젝트 결과물을 모아 보여주는 디지털 아카이브">
+  <title>PROJECT ARCHIVE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top">P / ARCHIVE</a>
+    <nav aria-label="주요 메뉴">
+      <a href="#works">PROJECTS</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+    <span class="top-index">2026 — DIGITAL EXHIBITION</span>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-meta"><span>ACADEMIC PROJECT / 2026</span><span>01 — 04</span></div>
+      <p class="eyebrow">A COLLECTION OF WORKS</p>
+      <h1>IDEAS INTO<br><em>OUTCOMES.</em></h1>
+      <div class="hero-bottom">
+        <p>하나의 프로젝트에서 출발한 생각과 결과물을<br>한곳에 모아 기록한 디지털 아카이브입니다.</p>
+        <a class="round-link" href="#works" aria-label="작업물 보기">↓</a>
+      </div>
+      <div class="hero-mark" aria-hidden="true">P.</div>
+    </section>
+
+    <section class="works section-wrap" id="works">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECTED OUTPUTS</p><h2>PROJECTS<span> / 결과물</span></h2></div>
+        <p class="section-note">작업물을 선택해 자세히 살펴보세요.</p>
+      </div>
+      <div class="work-grid">
+        <a class="work-card work-featured" href="#" data-placeholder>
+          <div class="card-visual visual-image"><span class="visual-label">VISUAL STUDY</span><span class="visual-symbol">✳</span></div>
+          <div class="card-info"><div><span class="number">01</span><h3>GENERATIVE IMAGES</h3><p>생성형 이미지 및 관련 자료</p></div><span class="arrow">↗</span></div>
+        </a>
+        <a class="work-card" href="#" data-placeholder>
+          <div class="card-visual visual-report"><span class="visual-label">DOCUMENT / REPORT</span><span class="visual-symbol">▤</span></div>
+          <div class="card-info"><div><span class="number">02</span><h3>REPORT / E-BOOK</h3><p>보고서 및 전자책</p></div><span class="arrow">↗</span></div>
+        </a>
+        <a class="work-card" href="#" data-placeholder>
+          <div class="card-visual visual-motion"><span class="visual-label">MOTION EFFECT</span><span class="motion-orbit"></span><span class="visual-symbol">▶</span></div>
+          <div class="card-info"><div><span class="number">03</span><h3>MOTION PROJECT</h3><p>모션 이펙트 결과물</p></div><span class="arrow">↗</span></div>
+        </a>
+        <a class="work-card" href="#" data-placeholder>
+          <div class="card-visual visual-extra"><span class="visual-label">PROCESS / ARCHIVE</span><span class="visual-symbol">＋</span></div>
+          <div class="card-info"><div><span class="number">04</span><h3>MORE MATERIALS</h3><p>기타 프로젝트 자료</p></div><span class="arrow">↗</span></div>
+        </a>
+      </div>
+      <p class="placeholder-note">※ 현재는 기본 틀입니다. 실제 파일을 받으면 각 카드에 이미지·보고서·영상 링크를 연결합니다.</p>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <p class="eyebrow">ABOUT THIS ARCHIVE</p>
+      <div class="about-content"><h2>작업의 과정과<br><em>결과를 한눈에.</em></h2><p>이 공간은 프로젝트의 주요 결과물을 간결하게 소개하고 공유하기 위한 전시형 아카이브입니다. 각 자료는 실제 결과물에 맞춰 순차적으로 연결됩니다.</p></div>
+    </section>
+  </main>
+
+  <footer><span>P / ARCHIVE</span><span>END OF COLLECTION — 2026</span></footer>
+
+  <div class="audio-control" aria-label="배경음악 제어">
+    <button id="audioToggle" type="button">♪ <span>PLAY MUSIC</span></button>
+    <button id="muteToggle" type="button" aria-label="음소거">SOUND ON</button>
+    <audio id="bgm" src="assets/bgm.mp3" loop preload="none"></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

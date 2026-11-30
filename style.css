@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+:root{--paper:#f2f0eb;--ink:#171717;--muted:#77746f;--blue:#2449d8;--red:#e64a36;--line:rgba(23,23,23,.18)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans','Noto Sans KR',sans-serif}
+a{color:inherit;text-decoration:none}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+.topbar{height:70px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font:11px 'DM Mono',monospace;letter-spacing:.08em}
+.wordmark{font-weight:500;font-size:14px}.topbar nav{display:flex;gap:32px}.topbar a:hover{color:var(--blue)}.top-index{color:var(--muted)}
+.hero{min-height:calc(86vh - 70px);padding:8vh 10vw 6vh;position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.hero-meta{position:absolute;top:32px;left:10vw;right:10vw;display:flex;justify-content:space-between;color:var(--muted);font:10px 'DM Mono',monospace;letter-spacing:.1em}
+.eyebrow{font:10px 'DM Mono',monospace;letter-spacing:.16em;color:var(--blue);margin:0 0 22px}
+.hero h1{font-size:clamp(68px,12vw,168px);line-height:.79;letter-spacing:-.085em;margin:0;font-weight:700;position:relative;z-index:1}
+h1 em,h2 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.08em}
+.hero-bottom{display:flex;align-items:end;justify-content:space-between;margin-top:48px;max-width:760px}
+.hero-bottom p{font-size:14px;line-height:1.9;color:#5f5c57}
+.round-link{width:48px;height:48px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:22px;transition:.25s}.round-link:hover{background:var(--blue);border-color:var(--blue);color:white;transform:translateY(4px)}
+.hero-mark{position:absolute;right:8vw;top:24%;font:italic 250px Georgia;color:rgba(36,73,216,.08);transform:rotate(-12deg);pointer-events:none}
+.section-wrap{padding:110px 10vw}
+.works{background:#e9e7e1}
+.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:42px}
+.section-heading h2{font-size:clamp(32px,5vw,62px);letter-spacing:-.06em;margin:0}.section-heading h2 span{font:13px 'Noto Sans KR',sans-serif;letter-spacing:0;color:var(--muted)}
+.section-note,.placeholder-note{font-size:12px;color:var(--muted)}
+.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px 22px}
+.work-card{display:block;min-width:0}.card-visual{height:270px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.visual-label{position:absolute;top:18px;left:20px;font:10px 'DM Mono',monospace;letter-spacing:.1em}
+.visual-symbol{font-size:100px;font-weight:400;transition:transform .5s}
+.work-card:hover .visual-symbol{transform:scale(1.13) rotate(12deg)}
+.visual-image{background:#c8c9c2;color:#171717}.visual-image:before{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(0,0,0,.4);border-radius:50%;box-shadow:0 0 0 25px rgba(0,0,0,.04),0 0 0 55px rgba(0,0,0,.03)}
+.visual-report{background:#d5d0c6;color:#2449d8}.visual-report .visual-symbol{font-size:130px}
+.visual-motion{background:#18234d;color:#f2f0eb}.visual-motion .visual-label{color:#cbd2ff}.motion-orbit{position:absolute;width:200px;height:200px;border:1px solid #6d7ee0;border-radius:50%;animation:spin 12s linear infinite}.motion-orbit:after{content:"";position:absolute;width:16px;height:16px;background:var(--red);border-radius:50%;top:15px;left:20px}
+.visual-extra{background:#e2b4a7;color:#171717}.visual-extra .visual-symbol{font-size:130px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.card-info{display:flex;justify-content:space-between;align-items:start;padding:17px 2px 0;border-top:1px solid var(--line);margin-top:12px}
+.number{font:10px 'DM Mono',monospace;color:var(--blue)}.card-info h3{font-size:18px;letter-spacing:-.03em;margin:7px 0 4px}.card-info p{font-size:12px;color:var(--muted);margin:0}.arrow{font-size:22px;transition:transform .2s}.work-card:hover .arrow{transform:translate(4px,-4px)}
+.placeholder-note{margin-top:32px}
+.about{display:grid;grid-template-columns:1fr 2fr;gap:30px}.about-content{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}.about h2{font-size:clamp(38px,6vw,76px);line-height:1.02;letter-spacing:-.07em;margin:0}.about-content>p{font-size:13px;line-height:2;color:var(--muted);max-width:300px;margin:0 0 5px}
+footer{border-top:1px solid var(--line);padding:24px 5vw;display:flex;justify-content:space-between;font:10px 'DM Mono',monospace;letter-spacing:.08em}
+.audio-control{position:fixed;z-index:20;right:22px;bottom:20px;display:flex;gap:8px;padding:7px;background:rgba(242,240,235,.92);border:1px solid var(--line);backdrop-filter:blur(10px)}
+.audio-control button{border:0;background:var(--ink);color:white;padding:10px 13px;font:10px 'DM Mono',monospace;cursor:pointer}.audio-control button+button{background:transparent;color:var(--ink);border:1px solid var(--line)}.audio-control button:hover{background:var(--blue);color:white}
+@media(max-width:700px){.topbar{padding:0 20px}.top-index{display:none}.hero{padding:110px 7vw 55px;min-height:75vh}.hero-meta{left:7vw;right:7vw}.hero h1{font-size:clamp(60px,16vw,110px)}.hero-mark{font-size:150px;right:2vw}.section-wrap{padding:75px 7vw}.section-heading{display:block}.section-note{margin-top:18px}.work-grid{grid-template-columns:1fr;gap:28px}.card-visual{height:230px}.about{grid-template-columns:1fr;gap:28px}.about-content{grid-template-columns:1fr;gap:20px}.about-content>p{max-width:440px}footer{padding:20px;gap:20px;font-size:8px}.audio-control{right:10px;bottom:10px}.audio-control button{padding:9px 10px}}
